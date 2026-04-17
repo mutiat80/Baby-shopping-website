@@ -1,0 +1,121 @@
+*{
+    margin-right: 0px;
+    margin-left: 0px;
+}
+
+.welcome{
+
+    color: rgb(242, 0, 255);
+    font-size: 30px;
+    font-weight: 50px;
+    font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.container_products{
+    
+background-color: rgb(211, 209, 204);
+    
+}
+
+h4{
+
+    color: rgb(202, 202, 213);
+
+}
+
+p{
+    color: #2099b2;
+}
+
+ 
+
+ .footer{
+    border: 1px solid brown;
+ 
+}
+
+li{
+
+    display:inline;
+
+    
+}
+ footer {
+  background-color: #777575;
+  color: rgb(231, 231, 239);
+  text-align: center;
+  padding: 20px 0;
+
+
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  display: block;
+  justify-content: right;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: hwb(345 91% 8%);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline; 
+}
+
+.social{
+    justify-items: left;
+    color: rgb(245, 177, 76);
+}
+
+
+
+.footer-section {
+  flex: 1; 
+  padding: 15px; 
+}
+
+#wrapper{
+
+    justify-content: space-around;
+}
+
+.signup{
+
+border: 1px solid darksalmon;
+width: 200px;
+background-color: orange;
+justify-self: end;
+padding-top: 2cap;
+margin-top:-360px;
+margin-right: 16px;
+margin-bottom: 0px;
+margin
+}
+
+.footer-contact{
+padding:90px;
+margin: -80px;
+ 
+}
+
+.footer-content{
+color: rgb(255, 145, 0); 
+
+}
+
+
+.pagenav{
+    
+    display: flex;
+  position: relative;
+  font-size: 18px;
+    
+   
+}
+
