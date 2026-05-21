@@ -44,7 +44,7 @@ li{
 }
  footer {
   background-color: #777575;
-  color: rgb(231, 231, 239);
+  color: rgb(3, 3, 20);
   text-align: center;
   padding: 20px 0;
 
@@ -60,7 +60,7 @@ li{
 }
 
 .footer-links a {
-  color: hwb(345 91% 8%);
+  color: hwb(330 5% 95%);
   text-decoration: none;
 }
 
@@ -70,7 +70,7 @@ li{
 
 .social{
     justify-items: left;
-    color: rgb(245, 177, 76);
+    color: rgb(96, 76, 245);
 }
 
 
@@ -92,7 +92,7 @@ width: 200px;
 background-color: orange;
 justify-self: end;
 padding-top: 2cap;
-margin-top:-360px;
+margin-top:-340px;
 margin-right: 16px;
 margin-bottom: 0px;
 margin
@@ -105,7 +105,7 @@ margin: -80px;
 }
 
 .footer-content{
-color: rgb(255, 145, 0); 
+color: #1100ff; 
 
 }
 
